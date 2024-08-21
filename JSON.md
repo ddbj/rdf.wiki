@@ -52,9 +52,8 @@
 
 
 ## 関連情報 ##
-* https://github.com/inutano/sra_metadata_toolkit (DBCLS太田さん)
+* https://github.com/inutano/sra_metadata_toolkit
 * https://github.com/inutano/insdc-accessions
-* MicrobeDB.jp BioSample JSON (DM4) モデル
 * https://schema.org/mainEntity
 * https://github.com/inutano/chip-atlas/tree/master/rdf
 * https://gist.github.com/inutano/80cade97ae6375be9d0c4b5e48436642
