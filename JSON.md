@@ -44,12 +44,12 @@
  }
 ]
 
-### サンプルレコードとDB毎の拡張プロパティ
+```
+## サンプルレコードとDB毎の拡張プロパティ
 * bioproject　https://github.com/ddbj/rdf/blob/main/example/PRJNA1139741.jsonld#L162-L203
 * biosample　https://github.com/ddbj/rdf/blob/main/example/SAMN19993849.jsonld#L283-L362
 
 
-```
 
 ## 関連情報 ##
 * https://github.com/inutano/sra_metadata_toolkit (DBCLS太田さん)
