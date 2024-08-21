@@ -1,24 +1,5 @@
 # DDBJ全レコードのJSONを設計する #
 各レコード／オブジェクトについてElasticsearchロード用JSONを設計する
-## 対象レコード
-* JGA
-* DRA
-* BioProject
-* BioSample
-* Trad
-* GEA
-* Taxonomy
-* JVar
-* MetaboBank（予定）
-
-## 関連情報 ##
-* https://github.com/inutano/sra_metadata_toolkit (DBCLS太田さん)
-* https://github.com/inutano/insdc-accessions
-* MicrobeDB.jp BioSample JSON (DM4) モデル
-* https://schema.org/mainEntity
-* https://github.com/inutano/chip-atlas/tree/master/rdf
-* https://gist.github.com/inutano/80cade97ae6375be9d0c4b5e48436642
-* https://github.com/w3c/dxwg/wiki/Qualified-relations
 
 
 ## 基本構造 ##
@@ -63,4 +44,18 @@
  }
 ]
 
+### サンプルレコードとDB毎の拡張プロパティ
+* bioproject　https://github.com/ddbj/rdf/blob/main/example/PRJNA1139741.jsonld#L162-L203
+* biosample　https://github.com/ddbj/rdf/blob/main/example/SAMN19993849.jsonld#L283-L362
+
+
 ```
+
+## 関連情報 ##
+* https://github.com/inutano/sra_metadata_toolkit (DBCLS太田さん)
+* https://github.com/inutano/insdc-accessions
+* MicrobeDB.jp BioSample JSON (DM4) モデル
+* https://schema.org/mainEntity
+* https://github.com/inutano/chip-atlas/tree/master/rdf
+* https://gist.github.com/inutano/80cade97ae6375be9d0c4b5e48436642
+* https://github.com/w3c/dxwg/wiki/Qualified-relations
